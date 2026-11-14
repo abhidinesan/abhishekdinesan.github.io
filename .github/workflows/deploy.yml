@@ -1,13 +1,14 @@
 name: Deploy to GitHub Pages
 
+# Publishing is disabled. This workflow does not run, and pushes to main
+# no longer publish the site. To turn hosting back on, restore the push
+# trigger below and remove `if: false` from the job.
 on:
-  push:
-    branches:
-      - main
   workflow_dispatch:
 
 jobs:
   build-and-deploy:
+    if: false
     runs-on: ubuntu-latest
 
     steps:
