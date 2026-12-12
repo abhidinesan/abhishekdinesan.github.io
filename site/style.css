@@ -37,6 +37,9 @@ h2 { font-size: 1.1em; font-weight: 600; margin: 2.2em 0 0.5em; }
 .muted { color: var(--muted); }
 a.quiet { color: var(--muted); text-decoration: none; }
 a.quiet:hover { color: var(--fg); }
+a.icon { display: inline-block; vertical-align: middle; }
+a.icon svg { display: block; width: 18px; height: 18px; }
+.icons { display: flex; gap: 1.1em; align-items: center; }
 .small { font-size: 0.85em; }
 
 /* home */
