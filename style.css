@@ -1,0 +1,83 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --fg: #111;
+  --muted: #6b6b6b;
+  --rule: #ddd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111;
+    --fg: #ddd;
+    --muted: #8c8c8c;
+    --rule: #333;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  max-width: 40em;
+  margin: 0 auto;
+  padding: 3em 1.25em 5em;
+  font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--muted); }
+
+h1 { font-size: 1.5em; font-weight: 600; line-height: 1.25; margin: 0 0 0.5em; }
+h2 { font-size: 1.1em; font-weight: 600; margin: 2.2em 0 0.5em; }
+
+.muted { color: var(--muted); }
+a.quiet { color: var(--muted); text-decoration: none; }
+a.quiet:hover { color: var(--fg); }
+a.icon { display: inline-block; vertical-align: middle; }
+a.icon svg { display: block; width: 18px; height: 18px; }
+.icons { display: flex; gap: 1.1em; align-items: center; }
+.small { font-size: 0.85em; }
+
+/* home */
+
+.home { max-width: 60em; min-height: 100vh; min-height: 100dvh; padding: 2em 1.25em; display: grid; align-items: center; }
+.home main { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2em 4em; }
+.home h1, .home h2 { font-size: 1em; line-height: inherit; margin: 0 0 0.75em; }
+.home ul + h2 { margin-top: 2em; }
+
+
+ul.list { list-style: none; padding: 0; margin: 0; }
+ul.list li { display: flex; gap: 1em; margin-bottom: 0.35em; }
+.date { color: var(--muted); flex: 0 0 7em; }
+
+@media (max-width: 760px) {
+  .home main { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  ul.list li { flex-direction: column; gap: 0; margin-bottom: 0.75em; }
+  .date { flex-basis: auto; font-size: 0.85em; }
+}
+
+/* essays */
+
+header { margin-bottom: 3em; }
+header a { text-decoration: none; }
+
+blockquote { margin: 2em 0; padding-left: 1em; border-left: 2px solid var(--rule); }
+
+pre { overflow-x: auto; font-family: ui-monospace, Consolas, Menlo, monospace; font-size: 0.75em; line-height: 1.4; }
+
+table { border-collapse: collapse; font-size: 0.85em; width: 100%; }
+th, td { border-bottom: 1px solid var(--rule); padding: 0.5em 0.4em; text-align: left; vertical-align: top; }
+th { font-weight: 600; }
+
+figure { margin: 2em 0; }
+figcaption { font-size: 0.85em; color: var(--muted); }
+svg { max-width: 100%; height: auto; }
+
+hr { border: 0; border-top: 1px solid var(--rule); margin: 3em 0 1.5em; }
